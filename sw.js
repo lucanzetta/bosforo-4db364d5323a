@@ -1,4 +1,4 @@
-const prefix='regalo-vlog-', cache=prefix+'1798013355379'
+const prefix='regalo-vlog-', cache=prefix+'1798017353420'
 self.addEventListener('install',e=>e.waitUntil(caches.open(cache).then(c=>c.addAll(["./","index.html","gift.bin","porta.js","style.css","app.webmanifest","192.png","512.png","iphone.js","credits.txt"]))))
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(prefix)&&k!==cache).map(k=>caches.delete(k)))).then(()=>clients.claim())))
 self.addEventListener('fetch',e=>{if(e.request.method==='GET' && e.request.url.startsWith(self.registration.scope))e.respondWith(caches.open(cache).then(c=>c.match(e.request,{ignoreSearch:true})).then(x=>x||fetch(e.request)))})

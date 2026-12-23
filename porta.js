@@ -1,4 +1,6 @@
 (async function(){
+ // Chrome su Android offre l’installazione. La teniamo da parte per il pulsante dentro l’app.
+ addEventListener('beforeinstallprompt',e=>{e.preventDefault();window.installaConstatap=e})
  const form=document.querySelector('#unlock'),field=form.querySelector('input'),status=form.querySelector('p')
  const appleHome=navigator.standalone||matchMedia('(display-mode:standalone)').matches
  async function start(key){
