@@ -165,8 +165,6 @@ article > p:last-child {
   display: block;
   font-size: 12px;
   font-weight: bold;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
   color: var(--accent);
   margin-bottom: 12px;
 }
@@ -208,10 +206,6 @@ form p[role="alert"] {
 .grow {
   flex: 1;
   min-width: 120px;
-}
-.route {
-  border-left: 3px dashed var(--accent);
-  padding-left: 12px;
 }
 #world {
   touch-action: none;
